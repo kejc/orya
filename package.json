@@ -1,0 +1,36 @@
+{
+  "name": "orya",
+  "version": "0.0.1",
+  "description": "Orya Voice assistant, inspired from Hal 9000 and Jarvis",
+  "keywords": [
+    "voice",
+    "assistant",
+    "orya"
+  ],
+  "homepage": "https://github.com/kejc/orya#readme",
+  "bugs": {
+    "url": "https://github.com/kejc/orya/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kejc/orya.git"
+  },
+  "license": "ISC",
+  "author": "Kenneth Clausen",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "echo \"no test yet\""
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mic": "^2.1.2",
+    "node-fetch": "^3.3.2",
+    "play-sound": "^1.1.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
